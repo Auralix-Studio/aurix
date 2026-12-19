@@ -29,6 +29,7 @@ Aurix solo se conecta cuando una acción tuya lo necesita:
 • Git contra los repositorios que tú elijas.
 • Si compras Aurix Pro: el pago lo hace Google Play. Para activar el Pro, la app envía el identificador de la compra que da Google Play y un código de tu cuenta de Aurix (un resumen SHA-256, que no revela tu correo ni tu usuario) a un servicio de Auralix Studio en Cloudflare, que pregunta a Google si la compra es válida y responde con un permiso firmado. Ese servicio no guarda nada.
 • Si instalas o actualizas paquetes en la terminal (pkg), Google Play los entrega como parte de Aurix (Play Feature Delivery). La app comprueba cada paquete con la lista que viene dentro de la app. Aurix no envía datos tuyos en ese proceso.
+• Plugins con permiso de red (por ejemplo el de Claude): solo cuando ejecutas uno de sus comandos, y solo a los servidores que el plugin declara y que ves antes de instalarlo (Claude: api.anthropic.com). Envían lo que el comando necesita, como el texto seleccionado o el archivo abierto, con tu propia clave, que se guarda cifrada en el teléfono. Ese servicio trata los datos según su propia política.
 Lo que descargues o ejecutes desde la terminal (paquetes, dependencias) lo decides tú y va directamente al servicio que elijas. Esos servicios pueden ver, como mínimo, tu dirección IP.
 
 ## 6. Permisos
@@ -96,6 +97,7 @@ Aurix connects only when an action of yours needs it:
 • Git against the repositories you choose.
 • If you buy Aurix Pro: Google Play handles the payment. To turn Pro on, the app sends the purchase identifier that Google Play gives and a code for your Aurix account (a SHA-256 digest that does not reveal your email or user name) to an Auralix Studio service on Cloudflare, which asks Google whether the purchase is valid and replies with a signed permission. That service stores nothing.
 • If you install or upgrade packages in the terminal (pkg), Google Play delivers them as part of Aurix (Play Feature Delivery). The app checks each package against the list that comes inside the app. Aurix sends none of your data in that process.
+• Plugins with network permission (for example the Claude plugin): only when you run one of their commands, and only to the servers the plugin declares and you see before installing it (Claude: api.anthropic.com). They send what the command needs, such as the selected text or the open file, with your own key, which is stored encrypted on the phone. That service handles the data under its own policy.
 What you download or run from the terminal (packages, dependencies) is your decision and goes directly to the service you choose. Those services can see, at a minimum, your IP address.
 
 ## 6. Permissions

@@ -29,6 +29,7 @@ Aurix solo se conecta cuando una acción tuya lo necesita:
 • Git contra los repositorios que tú elijas.
 • Si compras Aurix Pro: el pago lo hace Google Play. Para activar el Pro, la app envía el identificador de la compra que da Google Play y un código de tu cuenta de Aurix (un resumen SHA-256, que no revela tu correo ni tu usuario) a un servicio de Auralix Studio en Cloudflare, que pregunta a Google si la compra es válida y responde con un permiso firmado. Ese servicio no guarda nada.
 • Si instalas o actualizas paquetes en la terminal (pkg), Google Play los entrega como parte de Aurix (Play Feature Delivery). La app comprueba cada paquete con la lista que viene dentro de la app. Aurix no envía datos tuyos en ese proceso.
+• Plugins con permiso de red (por ejemplo el de Claude): solo cuando ejecutas uno de sus comandos, y solo a los servidores que el plugin declara y que ves antes de instalarlo (Claude: api.anthropic.com). Envían lo que el comando necesita, como el texto seleccionado o el archivo abierto, con tu propia clave, que se guarda cifrada en el teléfono. Ese servicio trata los datos según su propia política.
 Lo que descargues o ejecutes desde la terminal (paquetes, dependencias) lo decides tú y va directamente al servicio que elijas. Esos servicios pueden ver, como mínimo, tu dirección IP.
 
 ## 6. Permisos
