@@ -1,8 +1,6 @@
-# Términos y condiciones · Aurix
+# Términos y condiciones de uso de Aurix
 
-## Versión y fecha
-
-Versión 1 · Última actualización: 24 de noviembre de 2026
+Versión 1 · Última actualización: 27 de noviembre de 2026
 
 ## 1. Quiénes somos y qué es esto
 
@@ -24,15 +22,15 @@ Esto no afecta a los componentes de código abierto que incluye la app: cada uno
 
 Tu código, tus archivos y tus proyectos son tuyos. Aurix no los sube a servidores de Auralix Studio, no tenemos derechos sobre ellos y no los usamos. Eres el único responsable de tus archivos, de hacer copias de seguridad y de que lo que crees, edites o publiques con la app sea lícito y respete los derechos de terceros.
 
-## 5. Terminal, Linux y Git: tú mandas, tú respondes
+## 5. Terminal y Git: tú mandas, tú respondes
 
-La terminal ejecuta los comandos que escribes, con los permisos de la app. Un comando puede borrar o modificar archivos, usar la red o instalar programas. Aurix no revisa lo que ejecutas ni lo que descargas con la terminal, con Linux (Alpine) o con Git, y no se hace responsable de sus efectos.
+La terminal ejecuta los comandos que escribes, con los permisos de la app. Un comando puede borrar o modificar archivos, usar la red o instalar programas. Aurix no revisa lo que ejecutas ni lo que descargas con la terminal o con Git, y no se hace responsable de sus efectos. Los paquetes que instalas con pkg son programas de terceros, cada uno con su propia licencia.
 
 No uses Aurix para atacar, acceder sin autorización o dañar sistemas o cuentas ajenas, crear o distribuir malware, ni para ninguna actividad ilícita.
 
 ## 6. Servicios de terceros
 
-Aurix se conecta, cuando tú lo pides, con servicios de otras empresas: Google (inicio de sesión), GitHub (inicio de sesión, clonar y subir repositorios) y Alpine Linux (descarga opcional de la imagen de Linux), además de los servidores y paquetes que uses desde la terminal. Esos servicios tienen sus propias condiciones y políticas de privacidad, que no controlamos. Aurix no está afiliada a Google, GitHub ni Alpine Linux. Android, Google Play, Google y GitHub son marcas de sus respectivos titulares.
+Aurix se conecta, cuando tú lo pides, con servicios de otras empresas: Google (inicio de sesión), GitHub (inicio de sesión, clonar y subir repositorios) y Cloudflare (alojamiento del repositorio de paquetes de Aurix), además de los servidores que uses desde la terminal. Esos servicios tienen sus propias condiciones y políticas de privacidad, que no controlamos. Aurix no está afiliada a Google, GitHub ni Cloudflare. Android, Google Play, Google y GitHub son marcas de sus respectivos titulares.
 
 ## 7. Cuenta y nombre
 
@@ -60,7 +58,7 @@ Puedes dejar de usar Aurix cuando quieras desinstalándola. Podemos suspender o 
 
 ## 13. Cambios en los términos
 
-Podemos actualizar estos términos. Publicaremos la nueva versión con su fecha en la app y en https://auralix-studio.github.io/aurix/terms.html. Si el cambio es importante, la app te pedirá aceptarlo de nuevo antes de seguir usándola.
+Podemos actualizar estos términos. Publicaremos la nueva versión con su fecha en la app y en https://aurix.aurx.pro/terms.html. Si el cambio es importante, la app te pedirá aceptarlo de nuevo antes de seguir usándola.
 
 ## 14. Ley aplicable
 
@@ -70,11 +68,12 @@ Estos términos se rigen por las leyes de la República del Perú. Las controver
 
 Para cualquier consulta sobre estos términos escribe a auralix@outlook.es. No envíes contraseñas, tokens ni código privado por correo.
 
-# Terms and Conditions
 
-## Version and date
+---
 
-Version 1 · Last updated: November 24, 2026
+# Aurix Terms and Conditions of Use
+
+Version 1 · Last updated: November 27, 2026
 
 ## 1. Who we are and what this is
 
@@ -96,15 +95,15 @@ This does not affect the open-source components the app includes: each one is go
 
 Your code, files and projects are yours. Aurix does not upload them to Auralix Studio servers, we have no rights over them and we do not use them. You alone are responsible for your files, for keeping backups and for making sure what you create, edit or publish with the app is lawful and respects third-party rights.
 
-## 5. Terminal, Linux and Git: you are in control, you are responsible
+## 5. Terminal and Git: you are in control, you are responsible
 
-The terminal runs the commands you type, with the app's permissions. A command can delete or change files, use the network or install programs. Aurix does not review what you run or what you download with the terminal, with Linux (Alpine) or with Git, and is not responsible for the results.
+The terminal runs the commands you type, with the app's permissions. A command can delete or change files, use the network or install programs. Aurix does not review what you run or what you download with the terminal or with Git, and is not responsible for the results. Packages you install with pkg are third-party programs, each under its own license.
 
 Do not use Aurix to attack, gain unauthorized access to or damage other people's systems or accounts, to create or distribute malware, or for any unlawful activity.
 
 ## 6. Third-party services
 
-When you ask it to, Aurix connects to services from other companies: Google (sign-in), GitHub (sign-in, cloning and pushing repositories) and Alpine Linux (optional download of the Linux image), as well as any servers and packages you use from the terminal. Those services have their own terms and privacy policies, which we do not control. Aurix is not affiliated with Google, GitHub or Alpine Linux. Android, Google Play, Google and GitHub are trademarks of their respective owners.
+When you ask it to, Aurix connects to services from other companies: Google (sign-in), GitHub (sign-in, cloning and pushing repositories) and Cloudflare (hosting of the Aurix package repository), as well as any servers you use from the terminal. Those services have their own terms and privacy policies, which we do not control. Aurix is not affiliated with Google, GitHub or Cloudflare. Android, Google Play, Google and GitHub are trademarks of their respective owners.
 
 ## 7. Account and name
 
@@ -132,7 +131,7 @@ You may stop using Aurix at any time by uninstalling it. We may suspend or withd
 
 ## 13. Changes to these terms
 
-We may update these terms. We will publish the new version with its date in the app and at https://auralix-studio.github.io/aurix/terms.html. If the change is significant, the app will ask you to accept it again before you continue using it.
+We may update these terms. We will publish the new version with its date in the app and at https://aurix.aurx.pro/terms.html. If the change is significant, the app will ask you to accept it again before you continue using it.
 
 ## 14. Governing law
 

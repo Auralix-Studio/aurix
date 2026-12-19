@@ -1,8 +1,6 @@
-# Términos · Aurix
+# Términos y condiciones de uso de Aurix
 
-## Versión y fecha
-
-Versión 1 · Última actualización: 24 de noviembre de 2026
+Versión 1 · Última actualización: 27 de noviembre de 2026
 
 ## 1. Quiénes somos y qué es esto
 
@@ -24,15 +22,15 @@ Esto no afecta a los componentes de código abierto que incluye la app: cada uno
 
 Tu código, tus archivos y tus proyectos son tuyos. Aurix no los sube a servidores de Auralix Studio, no tenemos derechos sobre ellos y no los usamos. Eres el único responsable de tus archivos, de hacer copias de seguridad y de que lo que crees, edites o publiques con la app sea lícito y respete los derechos de terceros.
 
-## 5. Terminal, Linux y Git: tú mandas, tú respondes
+## 5. Terminal y Git: tú mandas, tú respondes
 
-La terminal ejecuta los comandos que escribes, con los permisos de la app. Un comando puede borrar o modificar archivos, usar la red o instalar programas. Aurix no revisa lo que ejecutas ni lo que descargas con la terminal, con Linux (Alpine) o con Git, y no se hace responsable de sus efectos.
+La terminal ejecuta los comandos que escribes, con los permisos de la app. Un comando puede borrar o modificar archivos, usar la red o instalar programas. Aurix no revisa lo que ejecutas ni lo que descargas con la terminal o con Git, y no se hace responsable de sus efectos. Los paquetes que instalas con pkg son programas de terceros, cada uno con su propia licencia.
 
 No uses Aurix para atacar, acceder sin autorización o dañar sistemas o cuentas ajenas, crear o distribuir malware, ni para ninguna actividad ilícita.
 
 ## 6. Servicios de terceros
 
-Aurix se conecta, cuando tú lo pides, con servicios de otras empresas: Google (inicio de sesión), GitHub (inicio de sesión, clonar y subir repositorios) y Alpine Linux (descarga opcional de la imagen de Linux), además de los servidores y paquetes que uses desde la terminal. Esos servicios tienen sus propias condiciones y políticas de privacidad, que no controlamos. Aurix no está afiliada a Google, GitHub ni Alpine Linux. Android, Google Play, Google y GitHub son marcas de sus respectivos titulares.
+Aurix se conecta, cuando tú lo pides, con servicios de otras empresas: Google (inicio de sesión), GitHub (inicio de sesión, clonar y subir repositorios) y Cloudflare (alojamiento del repositorio de paquetes de Aurix), además de los servidores que uses desde la terminal. Esos servicios tienen sus propias condiciones y políticas de privacidad, que no controlamos. Aurix no está afiliada a Google, GitHub ni Cloudflare. Android, Google Play, Google y GitHub son marcas de sus respectivos titulares.
 
 ## 7. Cuenta y nombre
 
@@ -60,7 +58,7 @@ Puedes dejar de usar Aurix cuando quieras desinstalándola. Podemos suspender o 
 
 ## 13. Cambios en los términos
 
-Podemos actualizar estos términos. Publicaremos la nueva versión con su fecha en la app y en https://auralix-studio.github.io/aurix/terms.html. Si el cambio es importante, la app te pedirá aceptarlo de nuevo antes de seguir usándola.
+Podemos actualizar estos términos. Publicaremos la nueva versión con su fecha en la app y en https://aurix.aurx.pro/terms.html. Si el cambio es importante, la app te pedirá aceptarlo de nuevo antes de seguir usándola.
 
 ## 14. Ley aplicable
 

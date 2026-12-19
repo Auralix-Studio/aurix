@@ -1,8 +1,6 @@
-# Privacidad · Aurix
+# Política de privacidad de Aurix
 
-## Versión y fecha
-
-Versión 1 · Última actualización: 24 de noviembre de 2026
+Versión 1 · Última actualización: 27 de noviembre de 2026
 
 ## 1. Responsable
 
@@ -10,13 +8,13 @@ Auralix Studio (https://aurx.pro) es el responsable de Aurix, el editor de códi
 
 ## 2. Resumen
 
-Aurix no tiene servidores propios, no muestra anuncios y no incluye herramientas de analítica ni de seguimiento. Lo que haces en la aplicación se queda en tu dispositivo, salvo lo que tú mismo envías a servicios de terceros, por ejemplo al subir código a GitHub. No vendemos ni compartimos tus datos.
+Aurix no guarda tus datos en servidores propios, no muestra anuncios y no incluye herramientas de analítica ni de seguimiento. Lo que haces en la aplicación se queda en tu dispositivo, salvo lo que tú mismo envías a servicios de terceros, por ejemplo al subir código a GitHub. No vendemos ni compartimos tus datos.
 
 ## 3. Datos que trata la aplicación
 
 • Cuenta de Google o GitHub (nombre, correo o usuario y foto): para iniciar sesión y mostrar tu cuenta. Se guardan solo en el dispositivo.
 • Nombre que escribes al registrarte: el que quieras que muestre la app. Se guarda solo en el dispositivo y puedes cambiarlo en Ajustes.
-• Token de acceso de GitHub: para clonar repositorios privados y subir cambios. Se guarda en el dispositivo, cifrado con una clave del Android Keystore, y solo se envía a GitHub cuando usas Git.
+• Token de acceso de GitHub: para clonar repositorios privados y subir cambios. Se guarda en el dispositivo, cifrado con una clave del Android Keystore, y solo se envía a GitHub cuando usas Git, incluida la vista de GitHub de un repositorio (sus forks y pull requests).
 • Tus archivos y proyectos: se quedan donde tú los guardes (almacenamiento de la aplicación o carpetas que elijas) y solo salen si tú los subes con Git o los compartes.
 • Ajustes (tema, tamaño de letra, idioma…) y el registro de que aceptaste estos términos (versión y fecha): solo en el dispositivo.
 
@@ -29,7 +27,8 @@ Aurix desactiva la copia de seguridad automática de Android, así que estos dat
 Aurix solo se conecta cuando una acción tuya lo necesita:
 • Inicio de sesión con Google, mediante el sistema de credenciales de Android y los servicios de Google Play, o con GitHub (github.com y api.github.com).
 • Git contra los repositorios que tú elijas.
-• Si activas Linux, la descarga única de una imagen mínima de Alpine Linux desde dl-cdn.alpinelinux.org, verificada con SHA-256.
+• Si compras Aurix Pro: el pago lo hace Google Play. Para activar el Pro, la app envía el identificador de la compra que da Google Play y un código de tu cuenta de Aurix (un resumen SHA-256, que no revela tu correo ni tu usuario) a un servicio de Auralix Studio en Cloudflare, que pregunta a Google si la compra es válida y responde con un permiso firmado. Ese servicio no guarda nada.
+• Si instalas o actualizas paquetes en la terminal (pkg), Google Play los entrega como parte de Aurix (Play Feature Delivery). La app comprueba cada paquete con la lista que viene dentro de la app. Aurix no envía datos tuyos en ese proceso.
 Lo que descargues o ejecutes desde la terminal (paquetes, dependencias) lo decides tú y va directamente al servicio que elijas. Esos servicios pueden ver, como mínimo, tu dirección IP.
 
 ## 6. Permisos
@@ -57,7 +56,7 @@ Aurix está dirigida a personas de 18 años o más y no recopilamos datos de men
 
 ## 10. Esta web y los avisos
 
-La web de Aurix (https://auralix-studio.github.io/aurix/) se aloja en GitHub Pages y, en las páginas de descargas e historial, consulta la API pública de GitHub. No incluye formularios de cuenta, cookies de seguimiento, analítica ni anuncios. GitHub recibe las solicitudes de navegación.
+La web de Aurix (https://aurix.aurx.pro/) se aloja en GitHub Pages y, en las páginas de descargas e historial, consulta la API pública de GitHub. No incluye formularios de cuenta, cookies de seguimiento, analítica ni anuncios. GitHub recibe las solicitudes de navegación.
 
 ## 11. Cambios y contacto
 

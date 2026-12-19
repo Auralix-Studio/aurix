@@ -2,20 +2,20 @@
 
 ## Disponibilidad
 
-Aurix todavía no está publicado. Cuando llegue a Google Play, esta página enlazará a su ficha. Desconfía de cualquier archivo APK de Aurix que no se anuncie en este sitio.
+Aurix se distribuye exclusivamente por Google Play. Por ahora solo pueden instalarla quienes participan en la prueba cerrada. Cuando se publique para todos, encontrarás el enlace en [Descargas](../downloads.html).
 
 ## Requisitos
 
-Android 8.0 (API 26) o superior. Para abrir carpetas del dispositivo, Aurix pide el permiso «Acceso a todos los archivos»; es opcional: sin él puedes trabajar en la carpeta propia de la aplicación.
+Necesitas Android 8.0 (API 26) o posterior. El identificador de la aplicación es `pro.auralix.aurix`.
 
-## Cuenta
+## Primer acceso
 
-Para usar Aurix hay que iniciar sesión con Google o con GitHub. Aurix no tiene cuentas propias ni servidores de Auralix Studio: el inicio de sesión se hace directamente con Google o GitHub.
+Inicia sesión con Google o GitHub. Para empezar sin conceder acceso al almacenamiento, guarda tus proyectos en Home. Si eliges una carpeta del dispositivo, sigue las indicaciones de Android para conceder el permiso correspondiente.
 
-## Terminal Linux (opcional)
+## Primeros pasos en la terminal
 
-La primera vez que activas Linux en la terminal, Aurix descarga una imagen mínima de Alpine Linux desde los servidores oficiales de Alpine y comprueba su huella SHA-256 antes de usarla. Necesita conexión a Internet y espacio libre.
+Abre la terminal de Aurix. El sistema base ya viene en la aplicación. Para instalar Python, ejecuta `pkg install python`. Google Play entrega los módulos necesarios bajo demanda mediante Play Feature Delivery. Si aparece una solicitud de confirmación, revisa el tamaño de la descarga antes de aceptarla.
 
-## Identificador y firma
+## Funciones Pro
 
-El identificador Android de la aplicación es pro.auralix.aurix. Una actualización solo se instala encima de la anterior si viene firmada con la misma clave.
+Aurix Pro se activa en la misma aplicación mediante una suscripción o un pago único con Google Play. Consulta [qué funciones incluye](../faq.html).

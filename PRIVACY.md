@@ -1,8 +1,6 @@
-# Privacidad · Aurix
+# Política de privacidad de Aurix
 
-## Versión y fecha
-
-Versión 1 · Última actualización: 24 de noviembre de 2026
+Versión 1 · Última actualización: 27 de noviembre de 2026
 
 ## 1. Responsable
 
@@ -10,13 +8,13 @@ Auralix Studio (https://aurx.pro) es el responsable de Aurix, el editor de códi
 
 ## 2. Resumen
 
-Aurix no tiene servidores propios, no muestra anuncios y no incluye herramientas de analítica ni de seguimiento. Lo que haces en la aplicación se queda en tu dispositivo, salvo lo que tú mismo envías a servicios de terceros, por ejemplo al subir código a GitHub. No vendemos ni compartimos tus datos.
+Aurix no guarda tus datos en servidores propios, no muestra anuncios y no incluye herramientas de analítica ni de seguimiento. Lo que haces en la aplicación se queda en tu dispositivo, salvo lo que tú mismo envías a servicios de terceros, por ejemplo al subir código a GitHub. No vendemos ni compartimos tus datos.
 
 ## 3. Datos que trata la aplicación
 
 • Cuenta de Google o GitHub (nombre, correo o usuario y foto): para iniciar sesión y mostrar tu cuenta. Se guardan solo en el dispositivo.
 • Nombre que escribes al registrarte: el que quieras que muestre la app. Se guarda solo en el dispositivo y puedes cambiarlo en Ajustes.
-• Token de acceso de GitHub: para clonar repositorios privados y subir cambios. Se guarda en el dispositivo, cifrado con una clave del Android Keystore, y solo se envía a GitHub cuando usas Git.
+• Token de acceso de GitHub: para clonar repositorios privados y subir cambios. Se guarda en el dispositivo, cifrado con una clave del Android Keystore, y solo se envía a GitHub cuando usas Git, incluida la vista de GitHub de un repositorio (sus forks y pull requests).
 • Tus archivos y proyectos: se quedan donde tú los guardes (almacenamiento de la aplicación o carpetas que elijas) y solo salen si tú los subes con Git o los compartes.
 • Ajustes (tema, tamaño de letra, idioma…) y el registro de que aceptaste estos términos (versión y fecha): solo en el dispositivo.
 
@@ -29,7 +27,8 @@ Aurix desactiva la copia de seguridad automática de Android, así que estos dat
 Aurix solo se conecta cuando una acción tuya lo necesita:
 • Inicio de sesión con Google, mediante el sistema de credenciales de Android y los servicios de Google Play, o con GitHub (github.com y api.github.com).
 • Git contra los repositorios que tú elijas.
-• Si activas Linux, la descarga única de una imagen mínima de Alpine Linux desde dl-cdn.alpinelinux.org, verificada con SHA-256.
+• Si compras Aurix Pro: el pago lo hace Google Play. Para activar el Pro, la app envía el identificador de la compra que da Google Play y un código de tu cuenta de Aurix (un resumen SHA-256, que no revela tu correo ni tu usuario) a un servicio de Auralix Studio en Cloudflare, que pregunta a Google si la compra es válida y responde con un permiso firmado. Ese servicio no guarda nada.
+• Si instalas o actualizas paquetes en la terminal (pkg), Google Play los entrega como parte de Aurix (Play Feature Delivery). La app comprueba cada paquete con la lista que viene dentro de la app. Aurix no envía datos tuyos en ese proceso.
 Lo que descargues o ejecutes desde la terminal (paquetes, dependencias) lo decides tú y va directamente al servicio que elijas. Esos servicios pueden ver, como mínimo, tu dirección IP.
 
 ## 6. Permisos
@@ -57,17 +56,18 @@ Aurix está dirigida a personas de 18 años o más y no recopilamos datos de men
 
 ## 10. Esta web y los avisos
 
-La web de Aurix (https://auralix-studio.github.io/aurix/) se aloja en GitHub Pages y, en las páginas de descargas e historial, consulta la API pública de GitHub. No incluye formularios de cuenta, cookies de seguimiento, analítica ni anuncios. GitHub recibe las solicitudes de navegación.
+La web de Aurix (https://aurix.aurx.pro/) se aloja en GitHub Pages y, en las páginas de descargas e historial, consulta la API pública de GitHub. No incluye formularios de cuenta, cookies de seguimiento, analítica ni anuncios. GitHub recibe las solicitudes de navegación.
 
 ## 11. Cambios y contacto
 
 Si esta política cambia, se publicará aquí la versión nueva con su fecha, y si el cambio es importante la app te lo avisará. Para consultas sobre privacidad escribe a auralix@outlook.es. No envíes contraseñas, tokens ni código privado por correo.
 
-# Privacy policy (English)
 
-## Version and date
+---
 
-Version 1 · Last updated: November 24, 2026
+# Aurix Privacy Policy
+
+Version 1 · Last updated: November 27, 2026
 
 ## 1. Controller
 
@@ -75,13 +75,13 @@ Auralix Studio (https://aurx.pro) is responsible for Aurix, the Android code edi
 
 ## 2. Summary
 
-Aurix has no servers of its own, shows no ads and includes no analytics or tracking tools. What you do in the app stays on your device, except what you yourself send to third-party services, for example when you push code to GitHub. We do not sell or share your data.
+Aurix does not keep your data on servers of its own, shows no ads and includes no analytics or tracking tools. What you do in the app stays on your device, except what you yourself send to third-party services, for example when you push code to GitHub. We do not sell or share your data.
 
 ## 3. Data the app handles
 
 • Google or GitHub account (name, email or username and photo): to sign you in and show your account. Stored only on the device.
 • The name you enter when you register: whatever you want the app to show. Stored only on the device and you can change it in Settings.
-• GitHub access token: to clone private repositories and push changes. Stored on the device, encrypted with an Android Keystore key, and sent only to GitHub when you use Git.
+• GitHub access token: to clone private repositories and push changes. Stored on the device, encrypted with an Android Keystore key, and sent only to GitHub when you use Git, including a repository's GitHub view (its forks and pull requests).
 • Your files and projects: they stay where you save them (the app storage or folders you choose) and leave only if you push them with Git or share them.
 • Settings (theme, font size, language…) and the record that you accepted these terms (version and date): only on the device.
 
@@ -94,7 +94,8 @@ Aurix turns off Android automatic backup, so this data is not copied to Google c
 Aurix connects only when an action of yours needs it:
 • Signing in with Google, through the Android credential system and Google Play services, or with GitHub (github.com and api.github.com).
 • Git against the repositories you choose.
-• If you enable Linux, a one-time download of a minimal Alpine Linux image from dl-cdn.alpinelinux.org, verified with SHA-256.
+• If you buy Aurix Pro: Google Play handles the payment. To turn Pro on, the app sends the purchase identifier that Google Play gives and a code for your Aurix account (a SHA-256 digest that does not reveal your email or user name) to an Auralix Studio service on Cloudflare, which asks Google whether the purchase is valid and replies with a signed permission. That service stores nothing.
+• If you install or upgrade packages in the terminal (pkg), Google Play delivers them as part of Aurix (Play Feature Delivery). The app checks each package against the list that comes inside the app. Aurix sends none of your data in that process.
 What you download or run from the terminal (packages, dependencies) is your decision and goes directly to the service you choose. Those services can see, at a minimum, your IP address.
 
 ## 6. Permissions
@@ -122,7 +123,7 @@ Aurix is intended for people aged 18 or over and we do not knowingly collect dat
 
 ## 10. This website and notices
 
-The Aurix website (https://auralix-studio.github.io/aurix/) is hosted on GitHub Pages and, on the downloads and history pages, queries the public GitHub API. It has no account forms, tracking cookies, analytics or ads. GitHub receives the browsing requests.
+The Aurix website (https://aurix.aurx.pro/) is hosted on GitHub Pages and, on the downloads and history pages, queries the public GitHub API. It has no account forms, tracking cookies, analytics or ads. GitHub receives the browsing requests.
 
 ## 11. Changes and contact
 

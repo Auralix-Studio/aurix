@@ -2,24 +2,28 @@
 
 ## Aplicación nativa
 
-Aurix está escrita en Kotlin con Jetpack Compose y un sistema de diseño propio, sin Material 3. La lógica que no depende de Android se prueba en la JVM con pruebas automáticas.
+Aurix está escrita en Kotlin con Jetpack Compose y un sistema de diseño propio. La lógica independiente de Android se prueba en la JVM.
 
 ## Motor del editor
 
-El editor usa sora-editor, que dibuja solo las líneas visibles, con un coloreado de sintaxis propio que se recalcula línea a línea. Con un archivo de 40 000 líneas y el teclado abierto se midió una mediana de 18 ms por fotograma en un emulador x86_64; en un teléfono real el resultado puede ser distinto.
+Aurix usa sora-editor para dibujar las líneas visibles y un motor propio para resaltar la sintaxis de 50 lenguajes. Incluye autocompletado, diagnósticos locales, un esquema de símbolos y un cliente LSP para conectar servidores de lenguaje.
 
-## Terminal
+## Terminal de Aurix
 
-La terminal usa un PTY nativo y un emulador ANSI propio, con hasta 8 pestañas y un servicio en primer plano para mantener sesiones activas en segundo plano. Incluye un entorno Linux opcional (Alpine ejecutado con proot) y un sistema base propio, compilado desde las fuentes para Aurix, que se está integrando.
+El sistema base viene dentro de la app e incluye Bash, Git y OpenSSH. La terminal usa un pseudoterminal nativo (PTY) y un emulador ANSI propio. Un servicio en primer plano ayuda a mantener las sesiones activas cuando cambias de aplicación.
+
+## Paquetes de Google Play
+
+Al ejecutar `pkg install python`, apt consulta el índice incluido en Aurix y resuelve las dependencias. Si faltan módulos, la app los solicita a Google Play mediante Play Feature Delivery. Aurix comprueba el tamaño y la huella SHA-256 de cada paquete antes de entregarlo a apt para su instalación con dpkg.
+
+## Plugins aislados
+
+Aurix crea un WebView para cada comando de JavaScript y lo destruye al terminar. El plugin carece de acceso directo a la red, al sistema de archivos y a la terminal. Sus permisos determinan si puede leer o modificar el documento abierto o copiar texto al portapapeles.
 
 ## Git
 
-Git funciona con JGit, sin depender de un binario externo: clonar, ramas, fusión, stash, diferencias y un resolutor visual de conflictos bloque a bloque. El inicio de sesión de GitHub permite usar repositorios privados.
+La interfaz de Git usa Eclipse JGit para clonar repositorios, comparar cambios, gestionar ramas, guardar cambios temporalmente con stash y fusionar ramas. El resolutor visual permite elegir qué conservar en cada bloque de un conflicto.
 
-## Archivos visibles para otras aplicaciones
+## Archivos del proyecto
 
-Aurix publica su carpeta «Aurix Linux» en el selector de archivos del sistema, de modo que otras aplicaciones, como los gestores de archivos, puedan acceder a ella.
-
-## Ayudas de código
-
-Aurix incluye autocompletado, diagnósticos locales (por ejemplo, paréntesis o comentarios sin cerrar), esquema de símbolos, plegado de bloques y un cliente LSP para conectar servidores de lenguaje que instales dentro de Linux. El cliente LSP es una función reciente y su resultado depende de cada servidor.
+Puedes trabajar en Home, la carpeta propia de Aurix, o conceder acceso al almacenamiento para abrir carpetas del dispositivo.

@@ -1,3 +1,5 @@
 # Publicaciones de Aurix
 
-El historial de versiones distribuidas se mantiene en https://github.com/Auralix-Studio/aurix/releases y se consulta desde changelog.html. No se declaran versiones publicadas antes de que existan sus releases.
+Aurix está en prueba cerrada en Google Play. Aún no hay versiones públicas en la tienda.
+
+Consulta el [historial](https://aurix.aurx.pro/changelog.html) y la [disponibilidad](https://aurix.aurx.pro/downloads.html).
